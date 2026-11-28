@@ -13,3 +13,8 @@ document.getElementById("btn").addEventListener("click", () => {
   caja.style.backgroundColor = "orchid";
   caja.style.borderRadius = "50%";
 });
+
+document.getElementById("msg").addEventListener("click", (e) => {
+   msg.textContent = "Game over!!!!.";
+    msg.style.color = "blue";
+})
