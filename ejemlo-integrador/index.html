@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 14 · Menú y modal</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+
+    <header class="barra">
+        <a class="marca" href="#inicio">
+            <span class="utp">UTP</span> Servicios
+        </a>
+        <button id="btnMenu" class="boton-menu" aria-controls="enlaces" aria-expanded="false">☰</button>
+        <nav id="enlaces" class="enlaces">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+
+    <section id="servicios">
+        <h2>Nuestros servicios</h2>
+        <div class="grid">
+            <article class="tarjeta">
+                <h3>Laboratorio web</h3>
+                <p>Prácticas de programación.</p>
+                <button class="ver-detalle" data-titulo="Tutorías" data-descripcion="Acompañamiento académico">
+                    Ver detalle
+                </button>
+            </article>
+        </div>
+    </section>
+
+
+    <dialog id="modalServicio" class="ventana" aria-labelledby="modalTitulo">
+        <div class="modal-cabecera">
+            <span>INFORMACIÓN DEL SERVICIO</span>
+            <button id="cerrarModal" aria-label="Cerrar">✕</button>
+        </div>
+        <div class="modal-cuerpo">
+            <h2 id="modalTitulo">Título del servicio</h2>
+            <p id="modalTexto">Descripción del servicio.</p>
+            <button id="entendido">Entendido</button>
+        </div>
+    </dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Aquí irá el encabezado y el contenido -->
+    <script src="script.js">/* Aquí irá J avaScript */</script>
+</body>
+
+</html>
